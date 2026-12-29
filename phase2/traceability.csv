@@ -1,0 +1,22 @@
+story_id,stakeholder,transcript_file,line
+US-01,card,,
+US-01,معاون آموزشی,transcripts/customer.md,061
+US-01,معاون آموزشی,transcripts/customer.md,065
+US-02,استاد,transcripts/professor.md,054
+US-03,دانشجوی سال آخر,transcripts/student.md,038
+US-03,دانشجوی سال آخر,transcripts/student.md,042
+US-04,دانشجوی سال آخر,transcripts/student.md,046
+US-05,card,,
+US-05,استاد,transcripts/professor.md,058
+US-05,استاد,transcripts/professor.md,066
+US-06,دانشجوی سال آخر,transcripts/student.md,046
+US-06,دانشجوی سال آخر,transcripts/student.md,066
+US-07,معاون آموزشی,transcripts/customer.md,037
+US-07,معاون آموزشی,transcripts/customer.md,041
+US-07,دانشجوی سال آخر,transcripts/student.md,062
+US-08,استاد,transcripts/professor.md,046
+US-08,دانشجوی سال آخر,transcripts/student.md,054
+US-09,card,,
+US-09,معاون آموزشی,transcripts/customer.md,045
+US-09,معاون آموزشی,transcripts/customer.md,049
+US-09,معاون آموزشی,transcripts/customer.md,057
